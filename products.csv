@@ -1,0 +1,101 @@
+product_id,product_name,category,description,price,rating,launch_date
+P001,Wireless Headphones Basic,Electronics,"wireless headphones for everyday use. electronics product with practical design, quality materials and useful features.",6866.19,4.8,2024-04-16
+P002,Smart Watch Plus,Electronics,"smart watch for everyday use. electronics product with practical design, quality materials and useful features.",14078.28,4.2,2024-05-01
+P003,Bluetooth Speaker Pro,Electronics,"bluetooth speaker for everyday use. electronics product with practical design, quality materials and useful features.",2975.86,3.3,2024-03-28
+P004,Laptop Stand Classic,Electronics,"laptop stand for everyday use. electronics product with practical design, quality materials and useful features.",6139.35,3.4,2024-05-10
+P005,Gaming Mouse Premium,Electronics,"gaming mouse for everyday use. electronics product with practical design, quality materials and useful features.",565.42,4.8,2025-05-06
+P006,Portable Charger Basic,Electronics,"portable charger for everyday use. electronics product with practical design, quality materials and useful features.",16906.18,3.2,2026-08-13
+P007,Webcam Plus,Electronics,"webcam for everyday use. electronics product with practical design, quality materials and useful features.",3463.78,3.7,2024-01-22
+P008,Mechanical Keyboard Pro,Electronics,"mechanical keyboard for everyday use. electronics product with practical design, quality materials and useful features.",324.79,3.2,2025-04-19
+P009,Wireless Headphones Classic,Electronics,"wireless headphones for everyday use. electronics product with practical design, quality materials and useful features.",11090.59,3.4,2025-04-20
+P010,Smart Watch Premium,Electronics,"smart watch for everyday use. electronics product with practical design, quality materials and useful features.",17532.82,3.6,2026-08-15
+P011,Bluetooth Speaker Basic,Electronics,"bluetooth speaker for everyday use. electronics product with practical design, quality materials and useful features.",14175.92,3.5,2025-07-20
+P012,Laptop Stand Plus,Electronics,"laptop stand for everyday use. electronics product with practical design, quality materials and useful features.",17701.49,4.0,2025-04-29
+P013,Gaming Mouse Pro,Electronics,"gaming mouse for everyday use. electronics product with practical design, quality materials and useful features.",11013.91,3.5,2024-06-15
+P014,Portable Charger Classic,Electronics,"portable charger for everyday use. electronics product with practical design, quality materials and useful features.",435.13,4.8,2024-01-14
+P015,Webcam Premium,Electronics,"webcam for everyday use. electronics product with practical design, quality materials and useful features.",14589.28,3.7,2025-07-18
+P016,Mechanical Keyboard Basic,Electronics,"mechanical keyboard for everyday use. electronics product with practical design, quality materials and useful features.",4309.14,3.6,2026-08-13
+P017,Wireless Headphones Plus,Electronics,"wireless headphones for everyday use. electronics product with practical design, quality materials and useful features.",2371.4,4.0,2026-07-31
+P018,Smart Watch Pro,Electronics,"smart watch for everyday use. electronics product with practical design, quality materials and useful features.",3285.06,3.9,2025-07-15
+P019,Bluetooth Speaker Classic,Electronics,"bluetooth speaker for everyday use. electronics product with practical design, quality materials and useful features.",11992.56,3.7,2025-01-24
+P020,Laptop Stand Premium,Electronics,"laptop stand for everyday use. electronics product with practical design, quality materials and useful features.",3900.57,4.2,2025-04-21
+P021,Cotton T Shirt Basic,Fashion,"cotton t shirt for everyday use. fashion product with practical design, quality materials and useful features.",17458.58,4.5,2024-06-10
+P022,Running Shoes Plus,Fashion,"running shoes for everyday use. fashion product with practical design, quality materials and useful features.",7233.07,4.8,2026-05-12
+P023,Denim Jacket Pro,Fashion,"denim jacket for everyday use. fashion product with practical design, quality materials and useful features.",16609.28,3.4,2025-12-27
+P024,Backpack Classic,Fashion,"backpack for everyday use. fashion product with practical design, quality materials and useful features.",9470.37,4.8,2025-12-25
+P025,Casual Watch Premium,Fashion,"casual watch for everyday use. fashion product with practical design, quality materials and useful features.",7117.84,3.7,2024-02-22
+P026,Sunglasses Basic,Fashion,"sunglasses for everyday use. fashion product with practical design, quality materials and useful features.",10643.76,4.8,2024-07-06
+P027,Hoodie Plus,Fashion,"hoodie for everyday use. fashion product with practical design, quality materials and useful features.",9859.53,3.4,2024-01-15
+P028,Wallet Pro,Fashion,"wallet for everyday use. fashion product with practical design, quality materials and useful features.",3140.92,3.2,2025-06-04
+P029,Cotton T Shirt Classic,Fashion,"cotton t shirt for everyday use. fashion product with practical design, quality materials and useful features.",13945.73,3.5,2025-04-16
+P030,Running Shoes Premium,Fashion,"running shoes for everyday use. fashion product with practical design, quality materials and useful features.",449.63,3.5,2025-01-26
+P031,Denim Jacket Basic,Fashion,"denim jacket for everyday use. fashion product with practical design, quality materials and useful features.",13176.06,4.5,2026-02-11
+P032,Backpack Plus,Fashion,"backpack for everyday use. fashion product with practical design, quality materials and useful features.",16688.08,4.3,2024-01-28
+P033,Casual Watch Pro,Fashion,"casual watch for everyday use. fashion product with practical design, quality materials and useful features.",15563.1,4.3,2026-07-18
+P034,Sunglasses Classic,Fashion,"sunglasses for everyday use. fashion product with practical design, quality materials and useful features.",1897.4,3.8,2025-07-27
+P035,Hoodie Premium,Fashion,"hoodie for everyday use. fashion product with practical design, quality materials and useful features.",5987.59,4.4,2026-05-21
+P036,Wallet Basic,Fashion,"wallet for everyday use. fashion product with practical design, quality materials and useful features.",5089.32,4.2,2026-01-08
+P037,Cotton T Shirt Plus,Fashion,"cotton t shirt for everyday use. fashion product with practical design, quality materials and useful features.",2327.9,4.4,2026-02-07
+P038,Running Shoes Pro,Fashion,"running shoes for everyday use. fashion product with practical design, quality materials and useful features.",13046.51,3.6,2025-02-01
+P039,Denim Jacket Classic,Fashion,"denim jacket for everyday use. fashion product with practical design, quality materials and useful features.",8989.06,4.1,2024-01-15
+P040,Backpack Premium,Fashion,"backpack for everyday use. fashion product with practical design, quality materials and useful features.",2172.97,3.9,2025-11-21
+P041,Coffee Maker Basic,Home,"coffee maker for everyday use. home product with practical design, quality materials and useful features.",758.47,4.3,2025-07-17
+P042,Desk Lamp Plus,Home,"desk lamp for everyday use. home product with practical design, quality materials and useful features.",10225.87,4.4,2025-04-29
+P043,Storage Organizer Pro,Home,"storage organizer for everyday use. home product with practical design, quality materials and useful features.",4636.65,3.9,2024-06-19
+P044,Bedsheet Set Classic,Home,"bedsheet set for everyday use. home product with practical design, quality materials and useful features.",3813.69,4.8,2026-04-18
+P045,Water Bottle Premium,Home,"water bottle for everyday use. home product with practical design, quality materials and useful features.",5356.87,3.5,2025-07-31
+P046,Air Purifier Basic,Home,"air purifier for everyday use. home product with practical design, quality materials and useful features.",11313.13,3.7,2025-10-07
+P047,Cushion Cover Plus,Home,"cushion cover for everyday use. home product with practical design, quality materials and useful features.",8325.77,3.6,2024-12-05
+P048,Cookware Set Pro,Home,"cookware set for everyday use. home product with practical design, quality materials and useful features.",16087.44,4.1,2025-05-20
+P049,Coffee Maker Classic,Home,"coffee maker for everyday use. home product with practical design, quality materials and useful features.",2372.29,3.8,2024-07-08
+P050,Desk Lamp Premium,Home,"desk lamp for everyday use. home product with practical design, quality materials and useful features.",2158.03,3.6,2026-08-15
+P051,Storage Organizer Basic,Home,"storage organizer for everyday use. home product with practical design, quality materials and useful features.",208.26,3.8,2024-09-15
+P052,Bedsheet Set Plus,Home,"bedsheet set for everyday use. home product with practical design, quality materials and useful features.",322.75,4.1,2025-10-10
+P053,Water Bottle Pro,Home,"water bottle for everyday use. home product with practical design, quality materials and useful features.",8829.46,4.4,2024-08-21
+P054,Air Purifier Classic,Home,"air purifier for everyday use. home product with practical design, quality materials and useful features.",6208.89,4.8,2025-01-08
+P055,Cushion Cover Premium,Home,"cushion cover for everyday use. home product with practical design, quality materials and useful features.",4093.22,4.1,2025-11-22
+P056,Cookware Set Basic,Home,"cookware set for everyday use. home product with practical design, quality materials and useful features.",6671.97,4.9,2025-07-17
+P057,Coffee Maker Plus,Home,"coffee maker for everyday use. home product with practical design, quality materials and useful features.",4593.64,4.4,2025-01-21
+P058,Desk Lamp Pro,Home,"desk lamp for everyday use. home product with practical design, quality materials and useful features.",5554.93,3.7,2024-03-21
+P059,Storage Organizer Classic,Home,"storage organizer for everyday use. home product with practical design, quality materials and useful features.",4947.97,4.9,2024-08-07
+P060,Bedsheet Set Premium,Home,"bedsheet set for everyday use. home product with practical design, quality materials and useful features.",1115.37,3.7,2024-08-12
+P061,Python Programming Basic,Books,"python programming for everyday use. books product with practical design, quality materials and useful features.",11491.09,4.4,2024-02-22
+P062,Machine Learning Plus,Books,"machine learning for everyday use. books product with practical design, quality materials and useful features.",8911.75,4.9,2025-02-19
+P063,Data Science Pro,Books,"data science for everyday use. books product with practical design, quality materials and useful features.",10749.59,3.3,2024-07-02
+P064,Business Strategy Classic,Books,"business strategy for everyday use. books product with practical design, quality materials and useful features.",4429.19,4.4,2024-10-06
+P065,Fiction Novel Premium,Books,"fiction novel for everyday use. books product with practical design, quality materials and useful features.",8570.82,4.9,2026-09-08
+P066,Self Help Basic,Books,"self help for everyday use. books product with practical design, quality materials and useful features.",9736.33,3.4,2025-08-31
+P067,Statistics Plus,Books,"statistics for everyday use. books product with practical design, quality materials and useful features.",2881.92,4.1,2025-04-08
+P068,Deep Learning Pro,Books,"deep learning for everyday use. books product with practical design, quality materials and useful features.",924.84,4.2,2026-08-12
+P069,Python Programming Classic,Books,"python programming for everyday use. books product with practical design, quality materials and useful features.",4119.51,4.4,2025-05-25
+P070,Machine Learning Premium,Books,"machine learning for everyday use. books product with practical design, quality materials and useful features.",4230.85,4.3,2026-03-30
+P071,Data Science Basic,Books,"data science for everyday use. books product with practical design, quality materials and useful features.",16941.25,3.9,2025-07-04
+P072,Business Strategy Plus,Books,"business strategy for everyday use. books product with practical design, quality materials and useful features.",16873.73,3.4,2026-09-14
+P073,Fiction Novel Pro,Books,"fiction novel for everyday use. books product with practical design, quality materials and useful features.",13286.58,3.6,2025-02-18
+P074,Self Help Classic,Books,"self help for everyday use. books product with practical design, quality materials and useful features.",15816.52,3.6,2026-02-02
+P075,Statistics Premium,Books,"statistics for everyday use. books product with practical design, quality materials and useful features.",3313.37,4.9,2025-07-25
+P076,Deep Learning Basic,Books,"deep learning for everyday use. books product with practical design, quality materials and useful features.",4842.02,4.9,2024-09-10
+P077,Python Programming Plus,Books,"python programming for everyday use. books product with practical design, quality materials and useful features.",16170.34,4.7,2024-01-09
+P078,Machine Learning Pro,Books,"machine learning for everyday use. books product with practical design, quality materials and useful features.",5163.19,4.4,2024-07-26
+P079,Data Science Classic,Books,"data science for everyday use. books product with practical design, quality materials and useful features.",16168.46,4.7,2024-04-29
+P080,Business Strategy Premium,Books,"business strategy for everyday use. books product with practical design, quality materials and useful features.",16002.2,4.6,2025-09-16
+P081,Yoga Mat Basic,Sports,"yoga mat for everyday use. sports product with practical design, quality materials and useful features.",3076.15,4.7,2026-05-01
+P082,Cricket Bat Plus,Sports,"cricket bat for everyday use. sports product with practical design, quality materials and useful features.",10535.8,3.8,2025-04-17
+P083,Football Pro,Sports,"football for everyday use. sports product with practical design, quality materials and useful features.",12009.99,3.2,2026-06-14
+P084,Resistance Bands Classic,Sports,"resistance bands for everyday use. sports product with practical design, quality materials and useful features.",5634.78,4.0,2024-06-11
+P085,Running Bottle Premium,Sports,"running bottle for everyday use. sports product with practical design, quality materials and useful features.",11804.56,3.6,2024-06-09
+P086,Badminton Racket Basic,Sports,"badminton racket for everyday use. sports product with practical design, quality materials and useful features.",520.76,4.0,2026-03-26
+P087,Fitness Tracker Plus,Sports,"fitness tracker for everyday use. sports product with practical design, quality materials and useful features.",13487.29,4.3,2024-05-14
+P088,Cycling Gloves Pro,Sports,"cycling gloves for everyday use. sports product with practical design, quality materials and useful features.",13032.45,3.7,2025-11-18
+P089,Yoga Mat Classic,Sports,"yoga mat for everyday use. sports product with practical design, quality materials and useful features.",1866.5,3.8,2025-01-09
+P090,Cricket Bat Premium,Sports,"cricket bat for everyday use. sports product with practical design, quality materials and useful features.",4657.47,4.2,2024-08-17
+P091,Football Basic,Sports,"football for everyday use. sports product with practical design, quality materials and useful features.",7196.53,4.7,2024-10-09
+P092,Resistance Bands Plus,Sports,"resistance bands for everyday use. sports product with practical design, quality materials and useful features.",7931.65,3.8,2025-08-31
+P093,Running Bottle Pro,Sports,"running bottle for everyday use. sports product with practical design, quality materials and useful features.",10468.47,4.0,2025-03-28
+P094,Badminton Racket Classic,Sports,"badminton racket for everyday use. sports product with practical design, quality materials and useful features.",4296.53,4.0,2025-05-30
+P095,Fitness Tracker Premium,Sports,"fitness tracker for everyday use. sports product with practical design, quality materials and useful features.",631.85,4.3,2024-01-17
+P096,Cycling Gloves Basic,Sports,"cycling gloves for everyday use. sports product with practical design, quality materials and useful features.",17902.99,4.0,2024-02-15
+P097,Yoga Mat Plus,Sports,"yoga mat for everyday use. sports product with practical design, quality materials and useful features.",16484.5,3.8,2026-01-14
+P098,Cricket Bat Pro,Sports,"cricket bat for everyday use. sports product with practical design, quality materials and useful features.",17164.63,3.8,2024-10-28
+P099,Football Classic,Sports,"football for everyday use. sports product with practical design, quality materials and useful features.",17406.42,4.8,2026-09-19
+P100,Resistance Bands Premium,Sports,"resistance bands for everyday use. sports product with practical design, quality materials and useful features.",1540.24,3.7,2026-07-16
